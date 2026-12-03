@@ -53,53 +53,53 @@ function calculate() {
         if (price.value >= 0 && price.value < 50) {
             multiply(355)
         } else if (price.value >= 50 && price.value < 150) {
-            multiply(196)
+            multiply(210)
         } else if (price.value >= 150 && price.value < 400) {
-            multiply(174)
+            multiply(185)
         } else if (price.value >= 400 && price.value < 800) {
-            multiply(157)
+            multiply(165)
         } else if (price.value >= 800 && price.value < 1200) {
-            multiply(151)
+            multiply(156)
         } else if (price.value >= 1200 && price.value < 2000) {
-            multiply(147)
+            multiply(151)
         } else if (price.value >= 2000 && price.value < 3000) {
-            multiply(143)
+            multiply(148)
         } else if (price.value >= 3000 && price.value < 4000) {
-            multiply(140)
+            multiply(147)
         } else if (price.value >= 4000 && price.value < 5000) {
-            multiply(137)
+            multiply(142)
         } else if (price.value >= 5000 && price.value < 7000) {
-            multiply(130)
+            multiply(140)
         } else if (price.value >= 7000 && price.value < 15000) {
-            multiply(132)
+            multiply(137)
         } else if (price.value >= 15000) {
-            multiply(128)
+            multiply(132)
         }
     } else {
         if (price.value >= 0 && price.value < 50) {
             multiply(355)
         } else if (price.value >= 50 && price.value < 150) {
-            multiply(196)
+            multiply(210)
         } else if (price.value >= 150 && price.value < 400) {
-            multiply(174)
+            multiply(185)
         } else if (price.value >= 400 && price.value < 800) {
-            multiply(157)
+            multiply(165)
         } else if (price.value >= 800 && price.value < 1200) {
-            multiply(151)
+            multiply(156)
         } else if (price.value >= 1200 && price.value < 2000) {
-            multiply(147)
+            multiply(151)
         } else if (price.value >= 2000 && price.value < 3000) {
-            multiply(145)
+            multiply(148)
         } else if (price.value >= 3000 && price.value < 4000) {
-            multiply(145)
+            multiply(147)
         } else if (price.value >= 4000 && price.value < 5000) {
-            multiply(145)
+            multiply(142)
         } else if (price.value >= 5000 && price.value < 7000) {
-            multiply(145)
+            multiply(140)
         } else if (price.value >= 7000 && price.value < 15000) {
-            multiply(145)
+            multiply(137)
         } else if (price.value >= 15000) {
-            multiply(145)
+            multiply(132)
     }
     
     bigResultButton.disabled = false
